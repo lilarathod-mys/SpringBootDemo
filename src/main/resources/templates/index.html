@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8" />
+  <title>SpringBootDemo</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 30px; }
+    .card { border: 1px solid #ddd; padding: 16px; margin: 12px 0; border-radius: 8px; }
+    code { background: #f6f6f6; padding: 2px 4px; }
+  </style>
+</head>
+<body>
+  <h1 th:text="${welcomeMessage}">Spring Boot Demo</h1>
+  <p>Trainer: <b th:text="${trainerName}">Trainer</b></p>
+  <p>STAGE 4 Spring Boot demo project (Eclipse-importable Maven project).</p>
+
+  <div class="card">
+    <h2>Web (Thymeleaf + MVC)</h2>
+    <ul>
+      <li><a href="/products">Product CRUD (MVC + Thymeleaf)</a></li>
+      <li><a href="/products/new">Add Product</a></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>REST APIs</h2>
+    <ul>
+      <li><a href="/api/hello?name=Student">/api/hello?name=Student</a></li>
+      <li><a href="/api/config">/api/config</a></li>
+      <li><a href="/api/products">/api/products</a></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Run</h2>
+    <p>Start MySQL (localhost:3306, db: <code>ict_jsp_servlet</code>, user/pass: <code>root/root</code>), then run <code>SpringBootDemoApplication</code>.</p>
+    <p>Default URL: <code>http://localhost:8081/</code></p>
+  </div>
+</body>
+</html>
