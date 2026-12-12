@@ -1,7 +1,4 @@
-/target/
-/.settings/
-/.classpath
-/.project
+﻿/target/
 /.idea/
 *.iml
 .mvn/wrapper/maven-wrapper.jar
